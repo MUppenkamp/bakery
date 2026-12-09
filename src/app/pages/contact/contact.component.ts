@@ -9,7 +9,7 @@ import { ButtonComponent } from "../../components/button/button.component";
   templateUrl: 'contact.component.html',
 })
 export class ContactComponent {
-  protected readonly name$ = signal<string>('');
-  protected readonly email$ = signal<string>('');
-  protected readonly message$ = signal<string>('');
+  protected name$ = signal<string>('');
+  protected email$ = signal<string>('');
+  protected message$ = signal<string>('');
 }
