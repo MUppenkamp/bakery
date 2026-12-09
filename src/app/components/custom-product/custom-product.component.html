@@ -1,0 +1,17 @@
+<h2 class="text-center">Du hast einen speziellen Wunsch?</h2>
+<p class="pb-3">
+  Grundsätzlich bin ich für fast alles offen und probiere gerne aus, was Du Dir wünscht! Natürlich
+  gebe ich immer mein Bestes, aber gerade bei neuen oder ausgefallenen Ideen klappt nicht immer
+  alles auf Anhieb. 😄
+</p>
+<p class="pb-8">
+  Schreib mir einfach, was du dir vorstellst, und dann schauen wir gemeinsam, was sich daraus machen
+  lässt! 🐭
+</p>
+
+<monauppi-textarea
+  [textareaId$]="'custom-product'"
+  [placeholder$]="'Beschreibung'"
+  [(value$)]="customProductText$"
+/>
+<monauppi-button [additionalClasses$]="'mt-6'" [centerButton$]="true">Hinzufügen</monauppi-button>
