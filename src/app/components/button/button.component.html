@@ -1,8 +1,18 @@
-<button
-  [type]="type$()"
-  [disabled]="disabled$()"
-  (click)="clicked.emit($event)"
-  [class]="variantClass$()"
->
-  <ng-content />
-</button>
+@if (centerButton$()) {
+  <div class="flex justify-center">
+    <ng-container *ngTemplateOutlet="defaultButton" />
+  </div>
+} @else {
+  <ng-container *ngTemplateOutlet="defaultButton" />
+}
+
+<ng-template #defaultButton>
+  <button
+    [type]="type$()"
+    [disabled]="disabled$()"
+    (click)="clicked.emit($event)"
+    [class]="variantClass$()"
+  >
+    <ng-content />
+  </button>
+</ng-template>
