@@ -56,15 +56,15 @@
   }
 
   h1 {
-    @apply text-6xl max-sm:text-5xl font-bold;
+    @apply text-6xl max-sm:text-5xl font-bold mb-10;
   }
 
   h2 {
-    @apply text-3xl max-sm:text-2xl font-semibold;
+    @apply text-3xl max-sm:text-2xl font-semibold mb-6;
   }
 
   h3 {
-    @apply text-2xl max-sm:text-xl font-semibold;
+    @apply text-2xl max-sm:text-xl font-semibold mb-4;
   }
 
   .title-xl {

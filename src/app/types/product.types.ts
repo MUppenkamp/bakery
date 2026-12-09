@@ -6,7 +6,7 @@ export type Product = {
   costPrice: number;
   imageUrl?: string;
   tags: ProductTag[];
-  category: 'Brot' | 'Kuchen' | 'Gebäck';
+  category: 'Brot' | 'Kuchen und Torten' | 'Gebäck';
   isFavorite?: boolean;
   options?: ProductOption[];
 };

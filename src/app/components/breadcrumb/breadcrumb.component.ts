@@ -15,7 +15,7 @@ export class BreadcrumbComponent {
     // TODO Maybe an icon to go to homepage
     // { url: '', name: '🤎' },
     // { url: '/Über', name: 'Über mich :)' },
-    { url: '/Produkte', name: 'Produkte' },
+    // { url: '/Produkte', name: 'Produkte' },
     // { url: '/Blog', name: 'Blog' },
     { url: '/Kontakt', name: 'Kontakt' },
   ];
